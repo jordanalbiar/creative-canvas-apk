@@ -46,7 +46,7 @@ Three versions, same studio. Pick the one that fits your device.
 **2 · Pick a job** (left, tab row). These 6 little buttons each do **one job**, words, video, pictures, numbers, settings, or colours. The **blue one** is open right now.
 *Say it like this: "Tap a button, pick a job."*
 
-**3 · Change the settings** (left, under the tabs). This is where you **change the thing you picked**. In the picture, it is changing a website. Give it a name, paste its link, and choose how Discord sees it.
+**3 · Change the settings** (left, under the tabs). This is where you **change the thing you picked**. In the picture, it is changing a website. Give it a name, paste its link, and choose how the call sees it.
 *Say it like this: "Pick a thing, then change it here."*
 
 **4 · Add a website** (right, top bar). Paste a link in the box. Press **Load**. The website appears on the stage. You can also pick the dark **Night** look and the picture size, **720p**, big and clear.
