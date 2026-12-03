@@ -5,7 +5,9 @@
 
 # Creative Canvas
 
-**A tiny TV studio for Discord.** Put your **camera**, a **website**, a **video** and **chat words** on one stage. Creative Canvas sends the whole stage to Discord as **one camera**.
+**A Swiss Army knife for live video.** Put your **camera**, a **website**, a **video** and **chat words** on one stage. Creative Canvas sends the whole stage to any website that takes a camera as **one camera**.
+
+It works anywhere. Discord, Zoom, a video call in your browser, a live stream, any WebRTC website you load in the Webviewer. Creative Canvas is its own app. It is not made by Discord, Facebook, or any other platform, and it is not affiliated with them.
 
 Your phone is the control room. Any site that needs a camera source, Discord, Zoom, a video call in your browser, just sees Creative Canvas as a normal camera.
 
@@ -31,7 +33,7 @@ Three versions, same studio. Pick the one that fits your device.
 
 - **Left is the Dashboard, the remote control.** Right is the **Canvas, the stage**. They are docked together and always move as one.
 - Everything is a box on the stage, you, a website, a video, chat words. Drag a box to move it. Pull its corner to make it bigger.
-- The app hands the whole stage to Discord as **one pretend camera**. Your friends just see a normal camera in the call. Showtime.
+- The app hands the whole stage to any website that takes a camera as **one pretend camera**. Your friends just see a normal camera in the call. Showtime.
 
 ## The whole app in one picture. What the numbers mean
 
@@ -86,16 +88,16 @@ The **Webviewer** is a tiny web browser that lives **inside** Creative Canvas. G
 2. **Press Load or Apply**. Press **Load** up top, or **Apply** in the settings. That tells the Webviewer: *"Go get this page."* It fetches the website, just like a normal browser does when you open a tab.
 3. **The site opens inside the app**. The website loads in a **small window inside the Canvas**, that window is called an **iframe**. The site is really there, live: videos can play, pages can scroll, and with **Interactive** switched on, your taps work on the site itself.
 4. **It becomes a box on the stage**. Once loaded, the website is just **one box on the stage**, like your camera or a picture. Drag it to move it, pull its corner to resize it, and use **Zoom in / Zoom out** in its settings to make the page inside look bigger or smaller so it fits just right.
-5. **Mirror sends it to Discord**. Tick **Mirror** and the app takes **fast photos of the Webviewer, 10 times every second**, and puts them on the broadcast. That is how the website, YouTube included, reaches your friends in Discord as moving video, even when a site will not share itself directly.
+5. **Mirror sends it to the call**. Tick **Mirror** and the app takes **fast photos of the Webviewer, 10 times every second**, and puts them on the broadcast. That is how the website, YouTube included, reaches your friends in the call as moving video, even when a site will not share itself directly.
 6. **Stuck? Reload it**. If a page gets stuck or stays black, press **Reload source** to load it again, or **Open in a new tab** to see it full-size. Some sites say "no" to living inside another page, for those, the **Mirror** trick in Step 5 is the way around.
 
-In short: **link in → Webviewer loads it → it sits on the stage → Discord sees it.** One Webviewer per Web Source. Add more sources to show more websites at once.
+In short: **link in → Webviewer loads it → it sits on the stage → the call sees it.** One Webviewer per Web Source. Add more sources to show more websites at once.
 
 ## How it works. Just 4 steps
 
 1. **Pick a thing**. Camera, website, YouTube, video, picture, words, or chat.
 2. **Put it on the stage**. Move it. Size it. Stack it. The stage is the finished picture.
-3. **Send it as one camera**. The app hands the whole stage to Discord as **one pretend camera**.
+3. **Send it as one camera**. The app hands the whole stage to any website that takes a camera as **one pretend camera**.
 4. **Friends watch**. Your friends just see a normal camera in the call. Showtime.
 
 ## Good to know
@@ -116,7 +118,7 @@ In short: **link in → Webviewer loads it → it sits on the stage → Discord 
 
 On the [landing page](https://jordanalbiar.github.io/creative-canvas-app/) the download button only appears after you accept the Terms of Use. The short version:
 
-1. **What you're getting**. Creative Canvas v3.3.2 is an Android app (an APK file) that puts your camera, websites, videos and chat on one stage and sends it to Discord as one virtual camera.
+1. **What you're getting**. Creative Canvas v3.3.2 is an Android app (an APK file) that puts your camera, websites, videos and chat on one stage and sends it to any website that takes a camera as one virtual camera.
 2. **It's free, and it's "as is"**. Provided as it is, with no promise it will work perfectly on every phone.
 3. **Install it yourself**. You're downloading the file directly, not from an app store. Only install it if you trust this page. Your phone may ask you to allow installs from your browser, that's normal for an APK, and you can turn that permission back off afterwards.
 4. **Only show what's yours**. Share cameras, websites, videos and words that are yours, or that you have permission to show.
