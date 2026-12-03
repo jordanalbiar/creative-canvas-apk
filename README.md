@@ -23,9 +23,15 @@ Three versions, same studio. Pick the one that fits your device.
 | **Linux 3.3.4** | Linux computer | 118 MB | Download coming soon, see below |
 | **Browser v61** | Firefox plus Tampermonkey | 1.7 MB | [creative-canvas-virtual-cam-v61.user.js](https://raw.githubusercontent.com/jordanalbiar/creative-canvas-app/main/creative-canvas-virtual-cam-v61.user.js) |
 
+![Android version](assets/version-android.webp)
+
 **Android.** Download the APK, open it on your phone to install. Your phone may ask you to allow installs from your browser, just this once. It opens on the landing page, dashboard and canvas closed, tap Canvas or Dash to open them.
 
+![Linux version](assets/version-linux.webp)
+
 **Linux.** The AppImage runs on a Linux computer. Download the file, make it runnable, and double click it. On Ubuntu 24.04 and newer you may need to install libfuse2 first. The Linux download is not hosted here yet. The file is too big for the repo and the upload did not go through. It will show up here as soon as the hosting is fixed.
+
+![Browser version](assets/version-browser.webp)
 
 **Browser.** Install Tampermonkey in Firefox, then open the userscript link above. Tampermonkey will ask to install it, and the dashboard and canvas will appear on any website you open. Press Shift and backtick to open the pair, press it again to hide them.
 
