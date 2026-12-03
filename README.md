@@ -29,7 +29,7 @@ Three versions, same studio. Pick the one that fits your device.
 
 ![Linux version](assets/version-linux.webp)
 
-**Linux.** The AppImage runs on a Linux computer. Download the file, make it runnable, and double click it. On Ubuntu 24.04 and newer you may need to install libfuse2 first. The Linux download is not hosted here yet. The file is too big for the repo and the upload did not go through. It will show up here as soon as the hosting is fixed.
+**Linux.** The AppImage runs on a Linux computer. Download the file, make it runnable, and double click it. This is an **Electron package**. It carries a whole **Chromium browser** inside it, which is why the file is 118 MB. The Creative Canvas code itself is only a few MB. On Ubuntu 24.04 and newer you may need to install libfuse2 first. The Linux download is not hosted here yet. The file is too big for the repo and the upload did not go through. It will show up here as soon as the hosting is fixed.
 
 ![Browser version](assets/version-browser.webp)
 
