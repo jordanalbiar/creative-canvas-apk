@@ -20,7 +20,7 @@ Three versions, same studio. Pick the one that fits your device.
 | Version | Runs on | Size | Current |
 | --- | --- | --- | --- |
 | **Android v3.3.2** | Android phone | 1.1 MB | [creative-canvas-v3.3.2.apk](https://github.com/jordanalbiar/creative-canvas-app/raw/main/creative-canvas-v3.3.2.apk) |
-| **Linux 3.3.4** | Linux computer | 118 MB | [5 part files plus a join script](https://github.com/jordanalbiar/creative-canvas-app/tree/main/linux) |
+| **Linux 3.3.4** | Linux computer | 118 MB | [one step installer](https://github.com/jordanalbiar/creative-canvas-app/raw/main/linux/install-linux.sh) |
 | **Browser v61** | Firefox plus Tampermonkey | 1.7 MB | [creative-canvas-virtual-cam-v61.user.js](https://raw.githubusercontent.com/jordanalbiar/creative-canvas-app/main/creative-canvas-virtual-cam-v61.user.js) |
 
 ![Android version](assets/version-android.webp)
@@ -29,7 +29,7 @@ Three versions, same studio. Pick the one that fits your device.
 
 ![Linux version](assets/version-linux.webp)
 
-**Linux.** The AppImage runs on a Linux computer. Download the file, make it runnable, and double click it. This is an **Electron package**. It carries a whole **Chromium browser** inside it, which is why the file is 118 MB. The Creative Canvas code itself is only a few MB. On Ubuntu 24.04 and newer you may need to install libfuse2 first. GitHub does not take one file this big, so the AppImage is split into 5 parts, each under 50 MB, in the [linux folder](https://github.com/jordanalbiar/creative-canvas-app/tree/main/linux). Download all 5 parts and run `join-appimage.sh` in the same folder to put the AppImage back together. The script checks the file with its MD5, 2792ba659844c9be115b3c5cdee570fd, then makes it runnable.
+**Linux.** The AppImage runs on a Linux computer. Download the file, make it runnable, and double click it. This is an **Electron package**. It carries a whole **Chromium browser** inside it, which is why the file is 118 MB. The Creative Canvas code itself is only a few MB. On Ubuntu 24.04 and newer you may need to install libfuse2 first. GitHub does not take one file this big, so the AppImage is split into 5 parts, each under 50 MB, in the [linux folder](https://github.com/jordanalbiar/creative-canvas-app/tree/main/linux). One download, one step: get [install-linux.sh](https://github.com/jordanalbiar/creative-canvas-app/raw/main/linux/install-linux.sh), open a terminal in the same folder, and run `bash install-linux.sh`. It downloads all 5 parts, joins them, checks the file with its MD5, 2792ba659844c9be115b3c5cdee570fd, and makes it runnable. Then double click the AppImage to run it. Or download the 5 parts one by one and run `join-appimage.sh` in the same folder.
 
 ![Browser version](assets/version-browser.webp)
 
