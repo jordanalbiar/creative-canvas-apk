@@ -116,6 +116,7 @@ header.dash,header.dash .dash-head{background:#23272E}
 .ver-grid{display:grid;grid-template-columns:1fr;gap:10px;margin-top:14px;text-align:left}
 @media(min-width:600px){.ver-grid{grid-template-columns:1fr 1fr 1fr}}
 .ver-card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 12px}
+.ver-card img.ver-art{display:block;width:100%;border-radius:8px;margin:0 0 10px;border:1px solid var(--line)}
 .ver-card h4{margin:0 0 4px;font-size:.95rem;color:var(--ink)}
 .ver-card .ver-meta{margin:0 0 10px;font-size:.72rem;letter-spacing:.06em;color:var(--ink2)}
 .ver-card p{margin:0 0 10px;color:var(--ink2);font-size:.9rem;line-height:1.6}
@@ -358,6 +359,7 @@ a{color:var(--cyan)} :focus-visible{outline:2px solid var(--cyan);outline-offset
       <div class="ver-grid">
         <article class="ver-card">
           <h4>📱 Android</h4>
+          <img class="ver-art" src="assets/version-android.webp" alt="Android phone showing Creative Canvas with its dashboard and canvas">
           <p class="ver-meta">CREATIVE CANVAS v3.3.2 · APK · 1.1 MB</p>
           <p>For an Android phone. The full app, with the dashboard, the canvas, the widgets, and the virtual camera built in.</p>
           <button type="button" class="install-btn" id="install-open">⬇ Install / Download</button>
@@ -370,6 +372,7 @@ a{color:var(--cyan)} :focus-visible{outline:2px solid var(--cyan);outline-offset
         </article>
         <article class="ver-card">
           <h4>💻 Linux</h4>
+          <img class="ver-art" src="assets/version-linux.webp" alt="Linux desktop computer showing Creative Canvas with its dashboard and canvas">
           <p class="ver-meta">CREATIVE CANVAS 3.3.4 · APPIMAGE · 118 MB</p>
           <p>For a Linux computer. Download the file, make it runnable, and double click it. On Ubuntu 24.04 and newer you may need to install libfuse2 first.</p>
           <p class="ver-note"><b>The Linux download is not hosted here yet.</b> The file is too big for the repo and the upload did not go through. It will show up here as soon as the hosting is fixed.</p>
@@ -377,6 +380,7 @@ a{color:var(--cyan)} :focus-visible{outline:2px solid var(--cyan);outline-offset
         </article>
         <article class="ver-card">
           <h4>🌐 Browser</h4>
+          <img class="ver-art" src="assets/version-browser.webp" alt="Web browser showing a video call with Creative Canvas floating over it">
           <p class="ver-meta">CREATIVE CANVAS v61 · USERSCRIPT · 1.7 MB</p>
           <p>For Firefox on any computer. The same studio, running right in the browser, no install of an app needed.</p>
           <ol class="steps-mini"><li>Install <b>Tampermonkey</b> in Firefox.</li><li>Tap the green <b>Install</b> button below.</li><li>Tampermonkey asks to install it, tap <b>Install</b>.</li><li>Open any website. The dashboard and the canvas appear on it.</li></ol>
