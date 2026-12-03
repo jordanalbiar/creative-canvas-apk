@@ -3,13 +3,29 @@
 ![The chalkboard header with the chalk logo and the dog](docs/readme-header.png)
 *The chalkboard header, with the chalk logo and the dog.*
 
-# Creative Canvas for Android
+# Creative Canvas
 
 **A tiny TV studio for Discord.** Put your **camera**, a **website**, a **video** and **chat words** on one stage. Creative Canvas sends the whole stage to Discord as **one camera**.
 
 Your phone is the control room. Any site that needs a camera source, Discord, Zoom, a video call in your browser, just sees Creative Canvas as a normal camera.
 
-📖 **Full illustrated guide:** https://jordanalbiar.github.io/creative-canvas-android
+📖 **Full illustrated guide:** https://jordanalbiar.github.io/creative-canvas-app/
+
+## Get it
+
+Three versions, same studio. Pick the one that fits your device.
+
+| Version | Runs on | Size | Current |
+| --- | --- | --- | --- |
+| **Android v3.3.2** | Android phone | 1.1 MB | [creative-canvas-v3.3.2.apk](https://github.com/jordanalbiar/creative-canvas-app/raw/main/creative-canvas-v3.3.2.apk) |
+| **Linux 3.3.4** | Linux computer | 118 MB | Download coming soon, see below |
+| **Browser v61** | Firefox plus Tampermonkey | 1.7 MB | [creative-canvas-virtual-cam-v61.user.js](https://raw.githubusercontent.com/jordanalbiar/creative-canvas-app/main/creative-canvas-virtual-cam-v61.user.js) |
+
+**Android.** Download the APK, open it on your phone to install. Your phone may ask you to allow installs from your browser, just this once. It opens on the landing page, dashboard and canvas closed, tap Canvas or Dash to open them.
+
+**Linux.** The AppImage runs on a Linux computer. Download the file, make it runnable, and double click it. On Ubuntu 24.04 and newer you may need to install libfuse2 first. The Linux download is not hosted here yet. The file is too big for the repo and the upload did not go through. It will show up here as soon as the hosting is fixed.
+
+**Browser.** Install Tampermonkey in Firefox, then open the userscript link above. Tampermonkey will ask to install it, and the dashboard and canvas will appear on any website you open. Press Shift and backtick to open the pair, press it again to hide them.
 
 ## What it is
 
@@ -94,13 +110,13 @@ In short: **link in → Webviewer loads it → it sits on the stage → Discord 
 ![The Download window with the Install button](docs/readme-download.png)
 *The Download window, tap Install to get the app.*
 
-**Creative Canvas v3.2 · Android APK · 1.1 MB**
+**Creative Canvas v3.3.2 · Android APK · 1.1 MB**
 
-📥 **[Download creative-canvas-v3.2.apk](creative-canvas-v3.2.apk)**
+📥 **[Download creative-canvas-v3.3.2.apk](https://github.com/jordanalbiar/creative-canvas-app/raw/main/creative-canvas-v3.3.2.apk)**
 
-On the [landing page](https://jordanalbiar.github.io/creative-canvas-android) the download button only appears after you accept the Terms of Use. The short version:
+On the [landing page](https://jordanalbiar.github.io/creative-canvas-app/) the download button only appears after you accept the Terms of Use. The short version:
 
-1. **What you're getting**. Creative Canvas v3.2 is an Android app (an APK file) that puts your camera, websites, videos and chat on one stage and sends it to Discord as one virtual camera.
+1. **What you're getting**. Creative Canvas v3.3.2 is an Android app (an APK file) that puts your camera, websites, videos and chat on one stage and sends it to Discord as one virtual camera.
 2. **It's free, and it's "as is"**. Provided as it is, with no promise it will work perfectly on every phone.
 3. **Install it yourself**. You're downloading the file directly, not from an app store. Only install it if you trust this page. Your phone may ask you to allow installs from your browser, that's normal for an APK, and you can turn that permission back off afterwards.
 4. **Only show what's yours**. Share cameras, websites, videos and words that are yours, or that you have permission to show.
@@ -112,4 +128,4 @@ When the download finishes, open it on your Android phone to install.
 
 ## Version
 
-**v3.2 is the one in use · v3.3 adds the dock, zoom & the touch switch.**
+**Android v3.3.2, Linux AppImage 3.3.4, browser userscript v61. All three build the same stage and send the same broadcast.**
